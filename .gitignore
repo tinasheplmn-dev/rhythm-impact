@@ -1,0 +1,9 @@
+# gebouwd door _bouw/bouw.mjs (GitHub Actions)
+/*.html
+/sitemap.xml
+/index.php/
+/_site/
+node_modules/
+.wrangler/
+.dev.vars
+.DS_Store

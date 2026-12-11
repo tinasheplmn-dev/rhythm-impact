@@ -1,0 +1,88 @@
+<!--JSONLD
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Proefles drums, percussie of klassiek slagwerk",
+  "serviceType": "Proefles",
+  "areaServed": ["Berlicum"],
+  "provider": { "@type": "EducationalOrganization", "name": "Rhythm Impact", "@id": "https://rhythmimpact.nl/#school" }
+}
+JSONLD-->
+<main id="inhoud">
+
+  <section class="paginakop" aria-label="Proefles boeken">
+    <figure class="paginakop-beeld"><img src="assets/img/ph-proefles-2000.webp" srcset="assets/img/ph-proefles-1000.webp 1000w, assets/img/ph-proefles-2000.webp 2000w" sizes="100vw" width="2000" height="1333" fetchpriority="high" alt="Leeg drumstel op een podium in een lichtbundel, klaar om te spelen" data-b="b1"></figure>
+    <div class="wrap" data-rev>
+      <span class="eyebrow" data-b="b2">Proefles boeken</span>
+      <h1 data-b="b3"><span class="regel">Eerste les.</span><span class="regel">Nul <span class="accent">drempels.</span></span></h1>
+      <p class="lead" data-b="b4">Kom langs, ga achter een speelklaar instrument zitten en voel of het klikt. Aanmelden duurt een minuut.</p>
+      <div class="held-knoppen">
+        <a class="knop knop-groot" href="#formulier" data-b="b5">Naar het formulier {{ic:i-pijl}}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sectie" id="formulier" aria-labelledby="form-kop">
+    <div class="wrap formblok om">
+      <div data-rev>
+        <div class="sectiekop">
+          <span class="eyebrow" data-b="b6">Zo werkt het</span>
+          <h2 id="form-kop" data-b="b7">In drie <span class="accent">tellen</span></h2>
+        </div>
+        <ol class="telstappen telstappen-kolom">
+          <li class="telstap"><h3 data-b="b8">Jij meldt je aan</h3><p data-b="b9">Twijfel je over het instrument? Kies "weet ik nog niet", dan kijken we samen.</p></li>
+          <li class="telstap"><h3 data-b="b10">Wij plannen met je</h3><p data-b="b11">We bellen of mailen om een moment te prikken dat past. Les kan van maandag t/m zaterdag.</p></li>
+          <li class="telstap"><h3 data-b="b12">Jij speelt</h3><p data-b="b13">Je krijgt les van een professionele docent op een speelklaar instrument. Na afloop weet je of het klikt.</p></li>
+        </ol>
+        <div class="infokaarten">
+          <div class="infokaart">
+            <b data-b="b14">Wat neem je mee?</b>
+            <p data-b="b15">Niets. Drumstel, stokken en percussie staan klaar in de studio. Kom zoals je bent.</p>
+          </div>
+          <div class="infokaart">
+            <b data-b="b16">Liever even bellen?</b>
+            <p data-b="b17">Dan plannen we je proefles direct in.</p>
+            <a class="contact-mail" href="{{tel-link}}" data-b="b18">{{ic:i-telefoon}}{{telefoon}}</a>
+            <a class="contact-mail" href="mailto:{{email}}" data-b="b19">{{ic:i-mail}}{{email}}</a>
+          </div>
+        </div>
+      </div>
+      <form class="form" data-rev data-mailto="{{email}}" data-onderwerp="Aanmelding proefles via de website" novalidate>
+        <div class="veld">
+          <span class="veldlabel" id="pf-instr-label">Welk instrument wil je proberen? <i>*</i></span>
+          <div class="chips" role="radiogroup" aria-labelledby="pf-instr-label">
+            <input type="radio" name="instrument" id="in-drums" value="Drums" data-label="Instrument" checked><label for="in-drums">Drums</label>
+            <input type="radio" name="instrument" id="in-perc" value="Percussie" data-label="Instrument"><label for="in-perc">Percussie</label>
+            <input type="radio" name="instrument" id="in-klas" value="Klassiek of melodisch slagwerk" data-label="Instrument"><label for="in-klas">Klassiek slagwerk</label>
+            <input type="radio" name="instrument" id="in-idk" value="Weet ik nog niet" data-label="Instrument"><label for="in-idk">Weet ik nog niet</label>
+          </div>
+        </div>
+        <div class="form-rij">
+          <div class="veld"><label for="pf-naam">Naam leerling <i>*</i></label><input id="pf-naam" name="naam" data-label="Naam leerling" type="text" autocomplete="name" required></div>
+          <div class="veld"><label for="pf-leeftijd">Leeftijd <i>*</i></label><input id="pf-leeftijd" name="leeftijd" data-label="Leeftijd" type="number" inputmode="numeric" min="4" max="99" required></div>
+        </div>
+        <div class="form-rij">
+          <div class="veld"><label for="pf-mail">E-mailadres <i>*</i></label><input id="pf-mail" name="email" data-label="E-mail" type="email" autocomplete="email" required></div>
+          <div class="veld"><label for="pf-tel">Telefoonnummer</label><input id="pf-tel" name="telefoon" data-label="Telefoon" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="veld"><label for="pf-msg">Wil je nog iets kwijt?</label><textarea id="pf-msg" name="bericht" data-label="Opmerking" placeholder="Ervaring, beschikbaarheid, vragen"></textarea></div>
+        <button class="knop knop-groot" type="submit">Boek mijn proefles {{ic:i-pijl}}</button>
+        <p class="form-status" role="status" tabindex="-1">Je mailprogramma opent met je aanmelding erin: druk op verzenden en klaar. Geen mailvenster gezien? Bel {{telefoon}} of mail {{email}}.</p>
+        <p class="form-noot">We nemen contact op om je proefles in te plannen. We gebruiken je gegevens alleen daarvoor.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="slotband" aria-labelledby="slot-kop">
+    <figure class="slotband-beeld" aria-hidden="true"><img src="assets/img/cta-vel-900.webp" width="900" height="1600" loading="lazy" alt="" data-b="b20"></figure>
+    <div class="wrap" data-rev>
+      <span class="eyebrow" data-b="b21">Eerst nog een vraag?</span>
+      <h2 id="slot-kop" data-b="b22">We horen je <span class="accent">graag</span></h2>
+      <p data-b="b23">Over lessen, tijden of tarieven: bel, mail of loop binnen in onze studio's in Berlicum.</p>
+      <div class="held-knoppen">
+        <a class="knop knop-groot" href="contact.html" data-b="b24">Naar contact {{ic:i-pijl}}</a>
+        <a class="knop knop-lijn knop-groot" href="lesaanbod.html#tarieven" data-b="b25">Bekijk de tarieven</a>
+      </div>
+    </div>
+  </section>
+</main>

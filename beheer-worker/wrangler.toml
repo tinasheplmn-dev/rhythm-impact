@@ -1,0 +1,18 @@
+# Beheer-API van rhythmimpact.nl/beheer. Uitrollen: npx wrangler deploy (vanuit deze map).
+name = "rhythm-impact-beheer"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+[vars]
+GITHUB_REPO = "tinasheplmn-dev/rhythm-impact"
+ORIGINS = "https://rhythmimpact.nl,https://www.rhythmimpact.nl"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "VUL-IN-NA-AANMAKEN"
+
+# Geheimen (niet in dit bestand, zetten met: npx wrangler secret put NAAM)
+#   GITHUB_TOKEN    fine-grained token, alleen repo rhythm-impact: Contents lezen/schrijven + Actions lezen
+#   SESSIE_SLEUTEL  willekeurige lange tekst
+#   HERSTELCODE     code voor rhythmimpact.nl/beheer/#herstel (eerste account of wachtwoord herstellen)

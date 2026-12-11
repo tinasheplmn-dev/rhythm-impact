@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kermis",
+    "titel": "Seizoensopening Balkum Kermis",
+    "datum": "2026-09-20",
+    "begin": "11:00",
+    "eind": "17:00",
+    "plek": "Muziekplein Buuf en Buuf, Berlicum",
+    "tekst": "Voorspelen, workshops, demonstraties en de drum-o-meter, afgesloten met bandcoaching-band Dirty Laundry en Gravity On Stage.",
+    "poster": "assets/img/poster-braderie.webp",
+    "knopTekst": "",
+    "knopLink": ""
+  },
+  {
+    "id": "rock",
+    "titel": "Rock Sunday",
+    "datum": "2026-11-08",
+    "begin": "14:00",
+    "eind": "",
+    "plek": "Café FF Ted, Berlicum",
+    "tekst": "Harde rock en metal: onze leerlingen laten de speakers trillen. Oordoppen aanbevolen.",
+    "poster": "assets/img/poster-rocksunday.webp",
+    "knopTekst": "",
+    "knopLink": ""
+  },
+  {
+    "id": "pubquiz",
+    "titel": "Top2000 PUBquiz",
+    "datum": "2026-12-19",
+    "begin": "19:00",
+    "eind": "23:00",
+    "plek": "Den Durpsherd, Berlicum",
+    "tekst": "Muziekintro's, Top2000-weetjes en live drummers, met live muziek van Dirty Laundry en Gravity On Stage. Entree gratis, teams van 4 tot 8 spelers. Drummers onder de 16 spelen mee met de middageditie: de Top2000 Bingo.",
+    "poster": "assets/img/poster-pubquiz-staand.webp",
+    "knopTekst": "Schrijf je team in",
+    "knopLink": "kalender.html#pubquiz"
+  },
+  {
+    "id": "soul",
+    "titel": "Soul Sunday",
+    "datum": "2027-03-07",
+    "begin": "",
+    "eind": "",
+    "plek": "'t Stamcafé, Berlicum",
+    "tekst": "Geen luchtgitaren maar dikke funk, zwoele soul en swingende disco-grooves. Neem je dansschoenen mee.",
+    "poster": "assets/img/poster-soulsunday.webp",
+    "knopTekst": "",
+    "knopLink": ""
+  },
+  {
+    "id": "kidz",
+    "titel": "Kidz On Drumz",
+    "datum": "2027-04-18",
+    "begin": "11:00",
+    "eind": "16:00",
+    "plek": "Kids Event Gestel, Zwembad Zegenwerp, Sint-Michielsgestel",
+    "tekst": "Voorspeelmiddag voor onze jongere drummers, dit jaar op het Kids Event met workshops en demonstraties.",
+    "poster": "assets/img/poster-kidz.webp",
+    "knopTekst": "",
+    "knopLink": ""
+  },
+  {
+    "id": "final",
+    "titel": "Final Countdown Slagwerkdag",
+    "datum": "2027-07-04",
+    "begin": "14:00",
+    "eind": "18:00",
+    "plek": "De Moerkoal, Middelrode",
+    "tekst": "De traditionele afsluiter van het seizoen: een slagwerkdag vol leerlingen die laten horen wat ze kunnen.",
+    "poster": "assets/img/poster-finalcountdown.webp",
+    "knopTekst": "",
+    "knopLink": ""
+  }
+]

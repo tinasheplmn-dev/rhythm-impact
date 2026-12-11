@@ -1,0 +1,44 @@
+[
+  {
+    "foto": "assets/img/studio-ingang",
+    "titel": "Hoofdingang",
+    "alt": "Hoofdingang van de studio's van Rhythm Impact aan de Kalmoes in Berlicum",
+    "breed": 1448,
+    "hoog": 1086
+  },
+  {
+    "foto": "assets/img/studio-melodisch",
+    "titel": "Melodisch slagwerk",
+    "alt": "Studio met marimba's, xylofoons en vibrafoons voor klassiek en melodisch slagwerk",
+    "breed": 1448,
+    "hoog": 1086
+  },
+  {
+    "foto": "assets/img/studio-drums-rood",
+    "titel": "Drumstudio",
+    "alt": "Drumstudio met twee drumstellen, een scherm en een speaker",
+    "breed": 1672,
+    "hoog": 941
+  },
+  {
+    "foto": "assets/img/studio-drums-blauw",
+    "titel": "Drumstudio",
+    "alt": "Drumstudio met een blauw en een wit drumstel en een versterker",
+    "breed": 1672,
+    "hoog": 941
+  },
+  {
+    "foto": "assets/img/studio-drums-zwart",
+    "titel": "Drumstudio",
+    "alt": "Drumstudio met twee zwarte drumstellen en lesmateriaal",
+    "breed": 1672,
+    "hoog": 941
+  },
+  {
+    "foto": "assets/img/studio-drums-wit",
+    "titel": "Drumstudio",
+    "alt": "Drumstudio met een wit en een zwart drumstel tegen witte gordijnen",
+    "breed": 1672,
+    "hoog": 941
+  }
+]

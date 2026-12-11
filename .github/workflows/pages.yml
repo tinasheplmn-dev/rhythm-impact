@@ -1,0 +1,44 @@
+# Bouwt de site uit _bouw/ en zet hem op GitHub Pages (rhythmimpact.nl).
+# Draait bij elke wijziging (ook vanuit het beheer) en elke nacht, zodat aftelklok en kalender actueel blijven.
+name: Website bouwen en publiceren
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publiceren:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.uitrol.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Site bouwen
+        run: node _bouw/bouw.mjs
+      - name: Site samenstellen
+        run: |
+          mkdir _site
+          cp -r *.html css js assets beheer index.php robots.txt sitemap.xml CNAME _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: uitrol
+        uses: actions/deploy-pages@v4

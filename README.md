@@ -35,14 +35,52 @@ Eigen foto's van Rhythm Impact zijn gebruikt waar ze scherp en groot genoeg zijn
 
 ## Draaien en uitrollen
 
+**Live:** https://rhythmimpact.nl via GitHub Pages, repo `tinasheplmn-dev/rhythm-impact` (branch `main`).
+**De repo is de bron.** Rhythm Impact past via het beheer zelf dingen aan; die wijzigingen staan alleen in de repo.
+Werk dus nooit vanuit een oude lokale kopie: haal eerst de laatste versie op.
+
 ```bash
+git clone https://github.com/tinasheplmn-dev/rhythm-impact.git   # of: git pull
+node _bouw/bouw.mjs       # bouwt de pagina's (ook nodig voor lokaal bekijken)
 node server.js            # http://localhost:8057
-node _bouw/bouw.mjs       # na een wijziging in _bouw/paginas/ of in de kop/voet
 ```
 
-De pagina's in de root worden gegenereerd uit `_bouw/bouw.mjs` (kop, menu, footer, actiebalk, meta) en `_bouw/paginas/*.html` (inhoud). Wijzig de inhoud daar en draai het bouwscript; wijzig de root-bestanden niet met de hand.
+Elke push naar `main` (ook een opslag in het beheer) start `.github/workflows/pages.yml`: die draait
+`node _bouw/bouw.mjs` en zet het resultaat op GitHub Pages. Elke nacht om 03.15 UTC draait hij ook,
+zodat aftelklok, kalender en Google-gegevens actueel blijven. Gebouwde bestanden (`*.html` in de root,
+`sitemap.xml`, `index.php/`) staan niet in de repo.
 
-Uitrollen: de map naar elke statische host (Vercel, Netlify, gewone webhosting). `vercel.json` staat klaar; `.vercelignore` laat `_bouw`, `server.js` en deze README buiten de upload. Bij andere hosts: upload alles behalve `_bouw/` en `server.js`.
+Opbouw:
+- `_bouw/bouw.mjs`: kop, menu, voet, meta en de onderdelen die uit data komen.
+- `_bouw/paginas/*.html`: de inhoud per pagina. Bewerkbare teksten en foto's hebben `data-b="bN"`;
+  `_bouw/markeer.mjs` geeft nieuwe elementen bij het bouwen vanzelf een nummer. Wil je iets juist niet
+  bewerkbaar maken: zet `data-vast` op het element. Bouw altijd lokaal vóór je commit, zodat de nummers
+  in de bron staan.
+- `_bouw/data/*.json`: kalender, lesdata, tarieven, examendata, docenten, studiofoto's, contactgegevens en
+  paginatitels. `{{telefoon}}`, `{{tel-link}}`, `{{tel-intl}}` en `{{email}}` in de pagina's komen uit
+  `instellingen.json`.
+- Foto's uit het beheer komen in `assets/img/upload/`.
+
+## Beheer (rhythmimpact.nl/beheer)
+
+Simpel dashboard voor Rhythm Impact: teksten en foto's aanpassen door erop te klikken in een voorbeeld van de
+site, plus vaste schermen voor kalender, lesdata, tarieven, examendata, docenten, studiofoto's,
+contactgegevens en Google-titels. Geschiedenis met terugdraaien per wijziging (alleen de regels van die
+wijziging; botst het met een latere wijziging op dezelfde plek, dan weigert hij). Nieuwe secties, pagina's,
+menu en opmaak blijven werk voor de websitebouwer.
+
+- `beheer/`: het dashboard (statisch, geen frameworks). `beheer/config.js` bevat het adres van de API.
+- `beheer-worker/`: Cloudflare Worker (gratis abonnement). Inloggen met e-mail en wachtwoord
+  (PBKDF2 in KV), sessies van 14 dagen, max. 8 mislukte pogingen per kwartier per IP. Schrijft wijzigingen
+  als één commit per opslag via de GitHub-API, alleen naar `_bouw/data/*.json`, bestaande
+  `_bouw/paginas/*.html` (geen nieuwe scripts, iframes of event-handlers) en `assets/img/upload/`.
+- Eerste account of wachtwoord kwijt: `rhythmimpact.nl/beheer/#herstel` met de herstelcode (geheim
+  `HERSTELCODE` in de Worker). Verdere beheerders via Beheerders → persoonlijke link (7 dagen geldig).
+- Uitrollen Worker: `cd beheer-worker && npx wrangler deploy`. Geheimen: `GITHUB_TOKEN` (fine-grained,
+  alleen deze repo, Contents lezen/schrijven + Actions lezen), `SESSIE_SLEUTEL`, `HERSTELCODE`.
+  Verloopt het GitHub-token, dan meldt het beheer dat opslaan niet lukt: maak een nieuw token en zet het
+  opnieuw met `npx wrangler secret put GITHUB_TOKEN`.
+- Kosten: niets (Cloudflare Workers en KV gratis laag, GitHub Actions gratis voor een openbare repo).
 
 ## Formulieren
 

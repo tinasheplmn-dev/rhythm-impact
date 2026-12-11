@@ -1,0 +1,123 @@
+<!--JSONLD
+{{evenementen-jsonld}}
+JSONLD-->
+<main id="inhoud">
+
+  <section class="paginakop kalenderkop" aria-label="Kalender">
+    <figure class="paginakop-beeld"><img src="assets/img/hero-bekken-1400.webp" srcset="assets/img/hero-bekken-900.webp 900w, assets/img/hero-bekken-1672.webp 1672w" sizes="100vw" width="1672" height="941" fetchpriority="high" alt="Drummer slaat op een gouden bekken in paars podiumlicht" data-b="b1"></figure>
+    <div class="wrap kalenderkop-raster">
+      <div data-rev>
+        <span class="eyebrow" data-b="b2">Kalender seizoen 26/27</span>
+        <h1 data-b="b3"><span class="regel">Zet het in</span><span class="regel">je <span class="accent">agenda.</span></span></h1>
+        <p class="lead" data-b="b4">Voorspeelmiddagen, de Top2000 PUBquiz en de lesvakanties op één plek.</p>
+      </div>
+      {{aftellen:groot}}
+    </div>
+  </section>
+
+  <section class="sectie" aria-labelledby="ev-kop">
+    <div class="wrap">
+      <div class="sectiekop" data-rev>
+        <span class="eyebrow" data-b="b5">Evenementen</span>
+        <h2 id="ev-kop" data-b="b6">Kom kijken, luisteren, <span class="accent">meedoen</span></h2>
+      </div>
+      <div class="evenementen" data-rev data-stagger data-beheer="kalender">
+{{kalenderlijst}}
+      </div>
+    </div>
+  </section>
+
+  <section class="sectie fluweel" aria-labelledby="les-kop">
+    <div class="wrap lesdata-raster">
+      <div class="sectiekop" data-rev>
+        <span class="eyebrow" data-b="b7">Lesdata en vakanties</span>
+        <h2 id="les-kop" data-b="b8">Het lesjaar in <span class="accent">één oogopslag</span></h2>
+        <p data-b="b9">Valt een feestdag op je lesdag, dan laat je docent zelf weten hoe de les verloopt of wordt ingehaald.</p>
+      </div>
+      <ol class="lesdata" data-rev data-stagger data-beheer="lesdata">
+{{lesdata}}
+      </ol>
+    </div>
+  </section>
+
+  <section class="sectie" id="pubquiz" aria-labelledby="pq-kop">
+    <div class="wrap pq-raster">
+      <div class="pq-info" data-rev>
+        <span class="eyebrow" data-b="b10">Inschrijven</span>
+        <h2 id="pq-kop" data-b="b11">Top2000 <span class="accent">PUBquiz</span></h2>
+        <ul class="pq-feiten">
+          <li data-b="b12"><span class="bol">{{ic:i-kalender}}</span>Zaterdag 19 december 2026</li>
+          <li data-b="b13"><span class="bol">{{ic:i-klok}}</span>19.00-23.00 uur</li>
+          <li data-b="b14"><span class="bol">{{ic:i-speld}}</span>Den Durpsherd, Berlicum</li>
+          <li data-b="b15"><span class="bol">{{ic:i-groep}}</span>Teams van 4 tot 8 spelers</li>
+          <li data-b="b16"><span class="bol">{{ic:i-euro}}</span>Entree gratis</li>
+        </ul>
+        <div class="pq-noot">
+          <b data-b="b17">Drum je bij Rhythm Impact?</b>
+          <p data-b="b18">Schrijf je dan in als drummer. Naast de quiz kun je een nummer uit de Top2000-geschiedenis voorspelen (maximaal 4 minuten, zonder begeleiding van je docent). Schrijf je je zoon of dochter in die bij ons drumt? Kies dan ook voor drummer.</p>
+        </div>
+        <figure class="pq-poster"><img src="assets/img/poster-pubquiz-staand.webp" width="724" height="1024" loading="lazy" alt="Flyer van de Top2000 PUBquiz op 19 december 2026 in Den Durpsherd Berlicum" data-b="b19"></figure>
+      </div>
+
+      <div class="pq-vak" data-rev>
+        <p class="pq-fallback" data-pubquiz-fallback data-b="b20">Inschrijven gaat via ons <a class="streep" href="https://docs.google.com/forms/d/e/1FAIpQLSdZaDA0I3foOilCQ79fgr4o3rPz1VWpM_N9tK6naTkTdX1WKQ/viewform" target="_blank" rel="noopener">inschrijfformulier {{ic:i-pijl}}</a></p>
+
+        <form class="form pq-form" data-pubquiz hidden novalidate>
+          <div class="veld">
+            <span class="veldlabel" id="pq-rol-label">Ik schrijf me in als <i>*</i></span>
+            <div class="chips" role="radiogroup" aria-labelledby="pq-rol-label">
+              <input type="radio" name="rol" id="pq-rol-d" value="Nee (inschrijven als deelnemer)" checked required><label for="pq-rol-d">Deelnemer</label>
+              <input type="radio" name="rol" id="pq-rol-dr" value="Ja (inschrijven als drummer)"><label for="pq-rol-dr">Drummer van Rhythm Impact</label>
+            </div>
+          </div>
+          <div class="form-rij">
+            <div class="veld"><label for="pq-naam">Je voor- en achternaam <i>*</i></label><input id="pq-naam" name="naam" type="text" autocomplete="name" required><small class="veld-hint">Je bent de teamcaptain.</small><span class="veld-fout" hidden></span></div>
+            <div class="veld"><label for="pq-mail">E-mailadres <i>*</i></label><input id="pq-mail" name="email" type="email" autocomplete="email" required><small class="veld-hint">Alleen voor informatie over de pubquiz.</small><span class="veld-fout" hidden></span></div>
+          </div>
+
+          <fieldset class="pq-drummer" data-drummer hidden>
+            <legend>Voor drummers</legend>
+            <div class="form-rij">
+              <div class="veld"><label for="pq-docent">Van wie heb je drumles? <i>*</i></label>
+                <select id="pq-docent" name="docent" data-verplicht>
+                  <option value="">Kies je docent</option>
+                  <option>Tonn</option><option>Patrick</option><option>Raymond</option><option>Bass</option><option>Danny</option><option>Eric</option>
+                </select><span class="veld-fout" hidden></span>
+              </div>
+              <div class="veld">
+                <span class="veldlabel" id="pq-leeftijd-label">Je leeftijd op 19 december <i>*</i></span>
+                <div class="chips" role="radiogroup" aria-labelledby="pq-leeftijd-label">
+                  <input type="radio" name="leeftijd" id="pq-l-o" value="Ouder dan 16" checked data-verplicht><label for="pq-l-o">16 of ouder</label>
+                  <input type="radio" name="leeftijd" id="pq-l-j" value="Jonger dan 16"><label for="pq-l-j">Jonger dan 16</label>
+                </div>
+              </div>
+            </div>
+            <div class="veld">
+              <span class="veldlabel" id="pq-voor-label">Wil je een nummer voorspelen? <i>*</i></span>
+              <div class="chips" role="radiogroup" aria-labelledby="pq-voor-label">
+                <input type="radio" name="voorspelen" id="pq-v-j" value="Ja" data-verplicht><label for="pq-v-j">Ja, graag</label>
+                <input type="radio" name="voorspelen" id="pq-v-n" value="Nee" checked><label for="pq-v-n">Nee</label>
+              </div>
+              <small class="veld-hint">Maximaal 4 minuten, zonder begeleiding van je docent. Het nummer hoeft niet in de Top2000 van dit jaar te staan.</small>
+            </div>
+            <p class="pq-bingo" data-bingo hidden>{{ic:i-noot}}Drummers onder de 16 doen mee met de middageditie: de Top2000 Bingo, ook op zaterdag 19 december.</p>
+          </fieldset>
+
+          <div class="form-rij">
+            <div class="veld"><label for="pq-team">Naam van je team <i>*</i></label><input id="pq-team" name="team" type="text" required><small class="veld-hint">Kies een originele naam.</small><span class="veld-fout" hidden></span></div>
+            <div class="veld"><label for="pq-spelers">Aantal spelers <i>*</i></label><input id="pq-spelers" name="spelers" type="number" inputmode="numeric" min="4" max="8" required><small class="veld-hint" data-spelers-hint>Minimaal 4 en maximaal 8 spelers.</small><span class="veld-fout" hidden></span></div>
+          </div>
+          <button class="knop knop-groot" type="submit">Schrijf ons team in {{ic:i-pijl}}</button>
+          <p class="form-noot">Je inschrijving komt direct binnen bij Rhythm Impact en Den Durpsherd.</p>
+        </form>
+
+        <div class="pq-klaar" data-pubquiz-klaar hidden tabindex="-1" role="status">
+          <span class="bol groot">{{ic:i-trofee}}</span>
+          <h3 data-b="b21">Team <span data-klaar-team></span> staat erop!</h3>
+          <p data-b="b22">Je inschrijving voor de Top2000 PUBquiz is binnen. Tot zaterdag 19 december in Den Durpsherd.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>

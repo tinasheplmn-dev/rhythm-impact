@@ -1,0 +1,66 @@
+[
+  {
+    "naam": "Tonn van de Veerdonk",
+    "rol": "Drums en slagwerk",
+    "label": "Medeoprichter",
+    "foto": "assets/img/team-tonn",
+    "telefoon": "06-55931820",
+    "email": "tonn@rhythmimpact.nl"
+  },
+  {
+    "naam": "Patrick van den Heuvel",
+    "rol": "Drums, slagwerk en workshops",
+    "label": "Medeoprichter",
+    "foto": "assets/img/team-patrick",
+    "telefoon": "06-51408934",
+    "email": "patrick@rhythmimpact.nl"
+  },
+  {
+    "naam": "Anita van de Veerdonk",
+    "rol": "Administratie",
+    "label": "Inschrijvingen en vragen",
+    "foto": "assets/img/team-anita",
+    "telefoon": "06-11471590",
+    "email": "anita@rhythmimpact.nl"
+  },
+  {
+    "naam": "Raymond Jansen",
+    "rol": "Drums",
+    "label": "",
+    "foto": "assets/img/team-raymond",
+    "telefoon": "06-24716385",
+    "email": ""
+  },
+  {
+    "naam": "Bass van de Veerdonk",
+    "rol": "Drums",
+    "label": "",
+    "foto": "assets/img/team-bass",
+    "telefoon": "06-19043594",
+    "email": "mrbassche@gmail.com"
+  },
+  {
+    "naam": "Danny Uijens",
+    "rol": "Drums",
+    "label": "",
+    "foto": "assets/img/team-danny",
+    "telefoon": "06-39886131",
+    "email": "Dionysius.drums@outlook.com"
+  },
+  {
+    "naam": "Marc Dufour",
+    "rol": "Slagwerk en drums",
+    "label": "",
+    "foto": "assets/img/team-marc",
+    "telefoon": "06-31179173",
+    "email": ""
+  },
+  {
+    "naam": "Eric Hermes",
+    "rol": "Drums",
+    "label": "",
+    "foto": "assets/img/team-eric",
+    "telefoon": "06-28424290",
+    "email": "eric@isdrummer.nl"
+  }
+]

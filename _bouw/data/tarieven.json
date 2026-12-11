@@ -1,0 +1,43 @@
+{
+  "kopLes": "Individuele lessen",
+  "kopJong": "< 21 jaar",
+  "kopOud": "> 21 jaar",
+  "perMaand": "p/mnd",
+  "rijen": [
+    {
+      "les": "Drumles",
+      "toelichting": "1x per week",
+      "duur": "30 min",
+      "jong": "68",
+      "oud": "80"
+    },
+    {
+      "les": "Orkest of klassiek slagwerk",
+      "toelichting": "HaFa",
+      "duur": "30 min",
+      "jong": "68",
+      "oud": "80"
+    },
+    {
+      "les": "Slagwerk",
+      "toelichting": "niet HaFa-gebonden",
+      "duur": "20 min",
+      "jong": "56",
+      "oud": "64"
+    },
+    {
+      "les": "Slagwerkgroep",
+      "toelichting": "HaFa",
+      "duur": "20 min",
+      "jong": "53",
+      "oud": "63"
+    },
+    {
+      "les": "Percussie",
+      "toelichting": "",
+      "duur": "30 min",
+      "jong": "68",
+      "oud": "80"
+    }
+  ]
+}

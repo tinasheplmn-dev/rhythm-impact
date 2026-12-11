@@ -1,0 +1,94 @@
+<!--JSONLD
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact Rhythm Impact",
+  "url": "https://rhythmimpact.nl/contact.html",
+  "mainEntity": {
+    "@type": ["EducationalOrganization", "LocalBusiness"],
+    "@id": "https://rhythmimpact.nl/#school",
+    "name": "Rhythm Impact",
+    "telephone": "{{tel-intl}}",
+    "email": "{{email}}",
+    "address": { "@type": "PostalAddress", "streetAddress": "Kalmoes 2", "postalCode": "5258 BZ", "addressLocality": "Berlicum", "addressCountry": "NL" },
+    "contactPoint": [
+      { "@type": "ContactPoint", "contactType": "Lessen en proeflessen", "telephone": "{{tel-intl}}", "email": "{{email}}", "availableLanguage": "nl" },
+      { "@type": "ContactPoint", "contactType": "Workshops, examens en groepen", "telephone": "+31651408934", "email": "patrick@rhythmimpact.nl", "availableLanguage": "nl" }
+    ]
+  }
+}
+JSONLD-->
+<main id="inhoud">
+
+  <section class="paginakop" aria-label="Contact">
+    <figure class="paginakop-beeld"><img src="assets/img/ph-contact-2000.webp" srcset="assets/img/ph-contact-1000.webp 1000w, assets/img/ph-contact-2000.webp 2000w" sizes="100vw" width="2000" height="1333" fetchpriority="high" alt="Drumstel op een donker podium onder een paarse spot" data-b="b1"></figure>
+    <div class="wrap" data-rev>
+      <span class="eyebrow" data-b="b2">Contact</span>
+      <h1 data-b="b3"><span class="regel">We horen je</span><span class="regel"><span class="accent">graag.</span></span></h1>
+      <p class="lead" data-b="b4">Vragen over lessen, een proefles plannen of iets anders? Bel, mail of loop binnen in onze studio's in Berlicum.</p>
+    </div>
+  </section>
+
+  <section class="sectie" aria-labelledby="bel-kop">
+    <div class="wrap">
+      <h2 id="bel-kop" class="visueel-verborgen" data-b="b5">Bellen of mailen</h2>
+      <div class="contactkaarten" data-rev data-stagger>
+        <div class="contactkaart">
+          <span class="eyebrow" data-b="b6">Algemeen en lessen</span>
+          <h3 data-b="b7">Lessen en proeflessen</h3>
+          <p data-b="b8">Voor meer informatie, het plannen van een proefles of andere vragen.</p>
+          <a class="groot-nummer" href="{{tel-link}}" data-b="b9">{{ic:i-telefoon}}{{telefoon}}</a>
+          <a class="contact-mail" href="mailto:{{email}}" data-b="b10">{{ic:i-mail}}{{email}}</a>
+        </div>
+        <div class="contactkaart">
+          <span class="eyebrow" data-b="b11">Workshops en examens</span>
+          <h3 data-b="b12">Workshops en examens</h3>
+          <p data-b="b13">Voor workshops en examens: vraag naar Patrick.</p>
+          <a class="groot-nummer" href="tel:+31651408934" data-b="b14">{{ic:i-telefoon}}06 51 40 89 34</a>
+          <a class="contact-mail" href="mailto:patrick@rhythmimpact.nl" data-b="b15">{{ic:i-mail}}patrick@rhythmimpact.nl</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sectie team-sectie" aria-labelledby="team-kop">
+    <div class="wrap">
+      <div class="sectiekop" data-rev>
+        <span class="eyebrow" data-b="b16">Ons team</span>
+        <h2 id="team-kop" data-b="b17">De mensen achter <span class="accent">de beat</span></h2>
+        <p data-b="b18">Bel of mail je docent direct. Voor inschrijvingen en algemene vragen is Anita je aanspreekpunt.</p>
+      </div>
+      {{docenten}}
+    </div>
+  </section>
+
+  <section class="sectie fluweel" aria-labelledby="loc-kop">
+    <div class="wrap">
+      <div class="sectiekop studio-kop" data-rev>
+        <div>
+          <span class="eyebrow" data-b="b19">Studio's</span>
+          <h2 id="loc-kop" data-b="b20">Onze studio's in <span class="accent">Berlicum</span></h2>
+          <p data-b="b21">Alle lessen vinden plaats in onze volledig uitgeruste studio's aan de Kalmoes.</p>
+        </div>
+        <address class="studio-adres">{{ic:i-speld}}<span data-b="b22"><b>Kalmoes 2</b>5258 BZ Berlicum</span><a class="streep" href="https://www.google.com/maps/search/?api=1&amp;query=Kalmoes+2+5258+BZ+Berlicum" target="_blank" rel="noopener" data-b="b23">Plan je route {{ic:i-route}}</a></address>
+      </div>
+      {{studiogalerij}}
+      <div class="lestijden lestijden-contact" data-rev data-stagger>
+        <div class="lestijd"><b data-b="b24">Lestijden maandag t/m vrijdag</b><span class="klokcijfers" data-b="b25">8.30-21.00</span><span data-b="b26">uur</span></div>
+        <div class="lestijd"><b data-b="b27">Lestijden zaterdag</b><span class="klokcijfers" data-b="b28">8.30-13.00</span><span data-b="b29">uur</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slotband" aria-labelledby="slot-kop">
+    <figure class="slotband-beeld" aria-hidden="true"><img src="assets/img/cta-vel-900.webp" width="900" height="1600" loading="lazy" alt="" data-b="b30"></figure>
+    <div class="wrap" data-rev>
+      <span class="eyebrow" data-b="b31">Of kom gewoon spelen</span>
+      <h2 id="slot-kop" data-b="b32">Boek een <span class="accent">proefles</span></h2>
+      <p data-b="b33">De snelste manier om ons te leren kennen? Achter het stel. Meld je aan en we plannen een moment dat past.</p>
+      <div class="held-knoppen">
+        <a class="knop knop-groot" href="proefles.html" data-b="b34">Boek een proefles {{ic:i-pijl}}</a>
+      </div>
+    </div>
+  </section>
+</main>

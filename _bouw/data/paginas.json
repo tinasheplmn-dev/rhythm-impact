@@ -1,0 +1,79 @@
+[
+  {
+    "bestand": "index.html",
+    "menu": "home",
+    "titel": "Drumles en slagwerkles in Berlicum | Rhythm Impact",
+    "omschrijving": "Drumles, percussie en klassiek slagwerk voor elke leeftijd en elk niveau. Speelklare studio's in Berlicum. Boek een proefles.",
+    "scripts": [
+      "js/hero-slag.js",
+      "js/aftellen.js"
+    ]
+  },
+  {
+    "bestand": "lesaanbod.html",
+    "menu": "lesaanbod",
+    "titel": "Lesaanbod: drums, percussie en klassiek slagwerk | Rhythm Impact",
+    "omschrijving": "Drumles in elke stijl, percussie van djembé tot conga en klassiek slagwerk tot de landelijke examens. Bekijk lestijden en tarieven."
+  },
+  {
+    "bestand": "workshops.html",
+    "menu": "workshops",
+    "titel": "Slagwerkworkshops voor groepen | Rhythm Impact",
+    "omschrijving": "Percussieworkshops voor bedrijven, scholen en groepen van 10 tot 100 personen. Alle instrumenten geregeld, op locatie of in onze studio."
+  },
+  {
+    "bestand": "bandcoaching.html",
+    "menu": "bandcoaching",
+    "titel": "Bandcoaching in Berlicum | Rhythm Impact",
+    "omschrijving": "Bandcoaching met Bas van Hal in Berlicum: timing, groove, samenspel en performance, toewerkend naar echte optredens. Geen auditie nodig."
+  },
+  {
+    "bestand": "samenwerking.html",
+    "menu": "samenwerking",
+    "titel": "Samenwerking met muziekverenigingen en scholen | Rhythm Impact",
+    "omschrijving": "Rhythm Impact leidt slagwerkers op voor harmonieën en fanfares in de regio. Bekijk onze partners of meld je vereniging of school aan."
+  },
+  {
+    "bestand": "kalender.html",
+    "menu": "kalender",
+    "titel": "Kalender en evenementen 26/27 | Rhythm Impact",
+    "omschrijving": "Voorspeelmiddagen, de Top2000 PUBquiz en de vakanties van seizoen 26/27. Schrijf je team direct in voor de pubquiz.",
+    "scripts": [
+      "js/aftellen.js",
+      "js/pubquiz.js"
+    ]
+  },
+  {
+    "bestand": "proefles.html",
+    "menu": "proefles",
+    "titel": "Proefles drums, percussie of slagwerk boeken | Rhythm Impact",
+    "omschrijving": "Boek een proefles drums, percussie of klassiek slagwerk in Berlicum. Alles staat klaar, aanmelden duurt een minuut."
+  },
+  {
+    "bestand": "contact.html",
+    "menu": "contact",
+    "titel": "Contact en studio's in Berlicum | Rhythm Impact",
+    "omschrijving": "Bel 073 503 29 44 of mail info@rhythmimpact.nl. Onze studio's vind je aan de Kalmoes 2 in Berlicum."
+  },
+  {
+    "bestand": "examens.html",
+    "menu": "lesaanbod",
+    "titel": "Slagwerkexamens A t/m D: data en aanmelden | Rhythm Impact",
+    "omschrijving": "Theorie- en praktijkexamens kleine trom, mallets en pauken in Berlicum. Bekijk de examendata 2026/2027, de exameneisen en meld je aan.",
+    "scripts": [
+      "js/datums.js"
+    ]
+  },
+  {
+    "bestand": "lesvoorwaarden.html",
+    "menu": "",
+    "titel": "Lesvoorwaarden | Rhythm Impact",
+    "omschrijving": "De lesvoorwaarden van Rhythm Impact: inschrijven, seizoen, betaling via incasso, eerder stoppen en vakanties."
+  },
+  {
+    "bestand": "privacy.html",
+    "menu": "",
+    "titel": "Privacyverklaring | Rhythm Impact",
+    "omschrijving": "Welke gegevens Rhythm Impact van je krijgt, waarvoor we ze gebruiken, hoe lang we ze bewaren en wat je rechten zijn."
+  }
+]
