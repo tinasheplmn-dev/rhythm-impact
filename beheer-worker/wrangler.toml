@@ -10,7 +10,7 @@ ORIGINS = "https://rhythmimpact.nl,https://www.rhythmimpact.nl"
 
 [[kv_namespaces]]
 binding = "KV"
-id = "VUL-IN-NA-AANMAKEN"
+id = "f1c9d26c707543b3a9db58ec43d5745d"
 
 # Geheimen (niet in dit bestand, zetten met: npx wrangler secret put NAAM)
 #   GITHUB_TOKEN    fine-grained token, alleen repo rhythm-impact: Contents lezen/schrijven + Actions lezen
